@@ -27,8 +27,6 @@ Smart-Calculator/
 ├── operations.py
 ├── test_operations.py
 ├── README.md
-├── function_practice.py
-└── loop_practice.py
 ```
 
 ## How to Run
