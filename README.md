@@ -27,6 +27,7 @@ Smart-Calculator/
 ├── operations.py
 ├── test_operations.py
 ├── README.md
+└── .gitignore
 ```
 
 ## How to Run
@@ -55,6 +56,8 @@ python test_operations.py
 - Exception handling
 - Modular programming
 - Basic automated testing
+- Git and GitHub basics
+- Using .gitignore to exclude unnecessary files
 
 ## Author
 
