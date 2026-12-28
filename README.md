@@ -2,6 +2,10 @@
 
 A beginner-friendly calculator built using Python.
 
+## Application Screenshot
+
+![Smart Calculator](screenshots/calculator.png)
+
 ## Features
 
 - Addition
@@ -27,7 +31,10 @@ Smart-Calculator/
 ├── operations.py
 ├── test_operations.py
 ├── README.md
-└── .gitignore
+├── .gitignore
+│
+└── screenshots/
+    └── calculator.png
 ```
 
 ## How to Run
@@ -58,6 +65,7 @@ python test_operations.py
 - Basic automated testing
 - Git and GitHub basics
 - Using .gitignore to exclude unnecessary files
+- Adding images to README using Markdown
 
 ## Author
 
